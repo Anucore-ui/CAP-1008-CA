@@ -16,4 +16,4 @@ int* smallerNumbersThanCurrent(int* nums, int numsSize, int* returnSize) {
     }
 
     return ans;
-}
+}   
